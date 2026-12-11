@@ -1,0 +1,11 @@
+
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+pypdf
+faiss-cpu
+sentence-transformerspip list
+python-dotenv
